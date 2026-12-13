@@ -9,6 +9,23 @@ tags: ['AI', 'Accountability', 'Ownership', 'Attribution', 'AI Ethics', 'Future 
 
 Note: This article was written by a human, but it was supported by AI tools to enhance the writing process. The insights and perspectives shared here are based on my personal experiences and reflections.
 
+*Who is responsible for AI-assisted work, who owns its outcomes, and how should human contributions be recognised?*
+
+## Table of Contents
+
+- [Introduction](#introduction)
+- [Part 1: Accountability in the AI Era](#part-1-accountability-in-the-ai-era)
+  - [Accountability Requires Understanding](#accountability-requires-understanding)
+  - [Tools, Autonomy, and the Loss of Determinism](#tools-autonomy-and-the-loss-of-determinism)
+  - [Attribution, Authorship, and Intent](#attribution-authorship-and-intent)
+  - [Psychological Ownership and the Cognitive Engagement Gap](#psychological-ownership-and-the-cognitive-engagement-gap)
+  - [Self-Perception, Metacognition, and Polarization](#self-perception-metacognition-and-polarization)
+  - [Two Exaggerated Positions](#two-exaggerated-positions)
+- [Conclusion](#conclusion)
+- [References](#references)
+
+## Introduction
+
 For quite some time, I have been following a debate that has grown increasingly intense over the past few weeks. I find it particularly interesting because it connects several fields of knowledge that I have always been deeply interested in: psychology, philosophy, sociology, and technology.
 
 At its core, this debate concerns the impact of AI on human creation and professional work. It has increasingly surfaced in different conversations, some of them emotionally charged discussions on social media. Across these discussions, I have identified three interconnected dimensions that, in my view, deserve to be examined together: accountability, ownership, and attribution in the AI era.
@@ -20,6 +37,8 @@ This analysis is split in two parts. The first part focuses on the concept of ac
 ## Part 1: Accountability in the AI Era
 
 > "Asking whether AI was used may still matter, but it cannot tell us whether anyone truly owns the resulting judgment." (Ye, 2026, §1)
+
+### Accountability Requires Understanding
 
 Where do we draw the line that separates the creator/developer/maker and the AI agent used in the creation process when we speak about accountability? 
 
@@ -33,6 +52,8 @@ When AI extends human knowledge and capabilities, the human remains actively inv
 
 The issue is not necessarily the delegation itself, but the delegation of judgment without retaining the capacity to evaluate and assume responsibility for its consequences.
 
+### Tools, Autonomy, and the Loss of Determinism
+
 I know this is a very sensitive topic as the counterargument often revolves around the idea that AI is merely a tool, and therefore the human using it should remain the owner of everything. The human being, since Pleistocene times, has always relied on tools and sourced the progress through their use. What is, then, the main difference between AI and the first stone tools? 
 
 If you ask me: in the implicit determinism embedded in all tools until today. Stone tools, hammers, and even computers follow the intentions and limitations set by their human creators. AI, however, introduces a level of autonomy and unpredictability that challenges this deterministic relationship, making accountability a far more complex issue.
@@ -44,6 +65,8 @@ The widespread adoption of agentic systems in the technology development has sta
 > "Evaluations, claims, decisions, and creative directions can be shaped by AI with no accountable human or institution prepared to stand behind them." (Ye, 2026, Abstract) 
 
 Consequently, defending a software development project and taking responsibility for an AI-assisted solution have become increasingly complex. We are even witnessing situations in which individuals openly acknowledge, sometimes proudly, that they do not understand the underlying decision-making processes or the rationale behind the AI-generated outputs they rely on.
+
+### Attribution, Authorship, and Intent
 
 Accountability cannot be examined in isolation from attribution. In traditional creative and professional environments, authorship and credit are generally associated with identifiable individuals or teams, although collaborative work has always made this distinction more complex. AI-assisted creation introduces an additional layer of ambiguity: when an AI system contributes significantly to the final outcome, how should credit be distributed? And, more importantly, how can we ensure that the distribution of credit does not become a means of diluting accountability?
 
@@ -59,6 +82,8 @@ The key to this new form of creation lies precisely in the concept of intent. Bu
 
 In this dichotomy between extension tool or replacement solution, is obvious that the architect role remains in the first but, does it still hold in the second? 
 
+### Psychological Ownership and the Cognitive Engagement Gap
+
 In their 2026 study, Psychological Ownership in AI-Assisted Software Development: A Qualitative Study of Developer’s Authorship, Responsibility and Cognitive Engagement in Collaborative Projects, Shukla and Sharma introduce the concept of the Cognitive Engagement Gap to describe a growing disconnect between the speed of AI-assisted software production and the depth of developers' cognitive engagement with the resulting code (Shukla & Sharma, 2026).
 
 They consider that this gap has significant implications for authorship and accountability in AI-assisted development. When developers are less cognitively engaged with the code, their sense of ownership and responsibility may diminish, raising questions about who truly "owns" the final product.
@@ -71,11 +96,15 @@ The researchers further identify several cognitive and professional risks associ
 4. Utility trap: Developers prioritize functional output over understanding the underlying implementation.
 5. Mentorship crisis: Junior developers may lose opportunities to develop foundational knowledge through manual implementation and problem-solving.
 
+### Self-Perception, Metacognition, and Polarization
+
 Finally, I would like to stress that there are other elements that help to radicalize these debates, and one of those elements is the self-perception of individual capabilities.
 
 In their 2026 study, AI Makes You Smarter but None the Wiser: The Disconnect Between Performance and Metacognition, Fernandes et al. (2026) investigated how AI assistance affects individuals' ability to assess their own performance. Across two studies involving logical reasoning tasks, participants using AI improved their performance but systematically overestimated how well they had performed. Interestingly, higher AI literacy was associated with lower metacognitive accuracy, suggesting that greater familiarity with AI did not necessarily translate into a more accurate assessment of one's own performance.
 
 In the ongoing debate between those who advocate for the widespread adoption of AI and those who defend its use primarily as a tool for augmenting human capabilities, these metacognitive biases introduce another layer of complexity. The discrepancy between actual performance and perceived competence can further intensify polarization, particularly when individuals struggle to distinguish their own capabilities from those of the systems they rely on.
+
+### Two Exaggerated Positions
 
 On one side of the debate, we find those who reject AI to the point of wanting to exclude it from the technological sphere altogether. In my view, this position overlooks the magnitude of the technological shift we are experiencing. AI represents a technological leap that will inevitably generate friction, accelerate profound changes, and reshape professions, particularly those closely connected to technology. As Thanos would say, it is inevitable. Attempting to prevent AI from becoming part of our technological landscape is unlikely to succeed; the more productive question is how we adapt to its implications.
 
@@ -84,6 +113,8 @@ On the other side, we find those who have elevated frontier AI models to the alt
 This position can be characterized by two simultaneous forms of overestimation: an exaggerated perception of AI's capabilities and an inflated perception of one's own understanding of, and control over, these systems.
 
 This combination can be particularly dangerous. Together, these biases may encourage excessive reliance, weaken critical evaluation, and increase the likelihood of misjudgments and unintended consequences when deploying AI systems.
+
+## Conclusion
 
 Ultimately, this journey leads nowhere if we remove the human being from the equation. A technological future in which we progressively delegate not only execution but also understanding and judgment risks weakening our collective knowledge, critical thinking, and capacity for independent reasoning. The objective should not be to compete with increasingly capable machines, nor to surrender our cognitive responsibilities to them, but to develop a form of collaboration in which technological progress continues to expand human capabilities rather than gradually displacing them.
 
