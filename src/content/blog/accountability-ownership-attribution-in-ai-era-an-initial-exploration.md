@@ -7,13 +7,15 @@ heroImage: '../../assets/ai-era.jpeg'
 tags: ['AI', 'Accountability', 'Ownership', 'Attribution', 'AI Ethics', 'Future of Work']
 ---
 
+Note: This article was written by a human, but it was supported by AI tools to enhance the writing process. The insights and perspectives shared here are based on my personal experiences and reflections.
+
 For quite some time, I have been following a debate that has grown increasingly intense over the past few weeks. I find it particularly interesting because it connects several fields of knowledge that I have always been deeply interested in: psychology, philosophy, sociology, and technology.
 
 At its core, this debate concerns the impact of AI on human creation and professional work. It has increasingly surfaced in different conversations, some of them emotionally charged discussions on social media. Across these discussions, I have identified three interconnected dimensions that, in my view, deserve to be examined together: accountability, ownership, and attribution in the AI era.
 
 To develop this perspective, I have drawn on academic studies, articles, and discussions. Some are recent, while others date back several years and provide valuable historical context. Together, these sources address several fundamental questions surrounding AI-assisted work, particularly those concerning responsibility, authorship, psychological ownership, and the self-perception of individual skills and capabilities.
 
-This analysis is split in two parts. The first part focuses on the concept of accountability and the new frameworks generated after the arrival of AI agents and automation. The second part will delve into the notions of ownership and attribution, centered in the human being, analyzing how the AI has affected the selfperception of competency in a way never experienced before.
+This analysis is split in two parts. The first part focuses on the concept of accountability and the new frameworks generated after the arrival of AI agents and automation. The second part will delve into the notions of ownership and attribution, centered in the human being, analyzing how the AI has affected the self-perception of competency in a way never experienced before.
 
 ## Part 1: Accountability in the AI Era
 
@@ -35,7 +37,7 @@ I know this is a very sensitive topic as the counterargument often revolves arou
 
 If you ask me: in the implicit determinism embedded in all tools until today. Stone tools, hammers, and even computers follow the intentions and limitations set by their human creators. AI, however, introduces a level of autonomy and unpredictability that challenges this deterministic relationship, making accountability a far more complex issue.
 
-The painter in Altamira and Velazquez used different technologies and tools, but in both scenarios who decided WHAT to represent and HOW to represent it was the human being. The tools, regardless of their sophistication, did not possess the autonomy to make these creative choices independently.
+The painter in Altamira and Velázquez used different technologies and tools, but in both scenarios who decided WHAT to represent and HOW to represent it was the human being. The tools, regardless of their sophistication, did not possess the autonomy to make these creative choices independently.
 
 The widespread adoption of agentic systems in the technology development has started to shift the HOW towards a sort of limbo where the human influence becomes less direct and more difficult to trace and in which the human has become spectator instead of director. 
 
@@ -47,15 +49,15 @@ Accountability cannot be examined in isolation from attribution. In traditional 
 
 The emergence of increasingly capable state-of-the-art (SOTA) models has accelerated a new wave of product development based on heavily delegated workflows. The so-called vibe coding approach is a particularly interesting example: humans define the objectives and direct AI agents, while much of the implementation is delegated to the systems themselves.
 
-What, then, is the position of the human being in this new paradigm? Is still the author of the final product if most of the decisiones were made silently by the AI agents, with minimal human intervention? This raises profound questions about the nature of authorship, responsibility, and the evolving role of humans in the creative and decision-making processes.
+What, then, is the position of the human being in this new paradigm? Is still the author of the final product if most of the decisions were made silently by the AI agents, with minimal human intervention? This raises profound questions about the nature of authorship, responsibility, and the evolving role of humans in the creative and decision-making processes.
 
 Would we still consider Velázquez the author of Las Meninas if the painting had been produced by an AI system following his instructions?
 
 > "My ownership is now at the intent level. I own the result. The stonemason feels ownership of the individual stone he carved. The architect feels ownership of the entire building because it was his vision that brought the stones together." (Shukla & Sharma, 2026, p. 27; participant P9)
 
-The key to this new form of creation lies precisely in the concept of intent. But is intent alone sufficient to establish human authorship? I believe this is a question without a clear answer and the analogies used to answer affirmartively are often insufficent and weak. This one, for example, compares the human author to an architect who owns the building because of his vision, when the vision includes the comprehension of all the systems involved, but in the case of AI, the "vision" is often distributed between the human and the AI agents, making the attribution of authorship far less straightforward.
+The key to this new form of creation lies precisely in the concept of intent. But is intent alone sufficient to establish human authorship? I believe this is a question without a clear answer and the analogies used to answer affirmatively are often insufficient and weak. This one, for example, compares the human author to an architect who owns the building because of his vision, when the vision includes the comprehension of all the systems involved, but in the case of AI, the "vision" is often distributed between the human and the AI agents, making the attribution of authorship far less straightforward.
 
-In this dicotomy between extension tool or replacement solution, is obvious that the architect role remains in the first but, does it still hold in the second? 
+In this dichotomy between extension tool or replacement solution, is obvious that the architect role remains in the first but, does it still hold in the second? 
 
 In their 2026 study, Psychological Ownership in AI-Assisted Software Development: A Qualitative Study of Developer’s Authorship, Responsibility and Cognitive Engagement in Collaborative Projects, Shukla and Sharma introduce the concept of the Cognitive Engagement Gap to describe a growing disconnect between the speed of AI-assisted software production and the depth of developers' cognitive engagement with the resulting code (Shukla & Sharma, 2026).
 
