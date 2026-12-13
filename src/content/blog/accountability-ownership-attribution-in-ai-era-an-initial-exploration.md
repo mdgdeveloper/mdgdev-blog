@@ -17,6 +17,7 @@ Note: This article was written by a human, but it was supported by AI tools to e
 - [Part 1: Accountability in the AI Era](#part-1-accountability-in-the-ai-era)
   - [Accountability Requires Understanding](#accountability-requires-understanding)
   - [Tools, Autonomy, and the Loss of Determinism](#tools-autonomy-and-the-loss-of-determinism)
+- [Part 2: Ownership and Attribution in the AI Era](#part-2-ownership-and-attribution-in-the-ai-era)
   - [Attribution, Authorship, and Intent](#attribution-authorship-and-intent)
   - [Psychological Ownership and the Cognitive Engagement Gap](#psychological-ownership-and-the-cognitive-engagement-gap)
   - [Self-Perception, Metacognition, and Polarization](#self-perception-metacognition-and-polarization)
@@ -65,6 +66,8 @@ The widespread adoption of agentic systems in the technology development has sta
 > "Evaluations, claims, decisions, and creative directions can be shaped by AI with no accountable human or institution prepared to stand behind them." (Ye, 2026, Abstract) 
 
 Consequently, defending a software development project and taking responsibility for an AI-assisted solution have become increasingly complex. We are even witnessing situations in which individuals openly acknowledge, sometimes proudly, that they do not understand the underlying decision-making processes or the rationale behind the AI-generated outputs they rely on.
+
+## Part 2: Ownership and Attribution in the AI Era
 
 ### Attribution, Authorship, and Intent
 
